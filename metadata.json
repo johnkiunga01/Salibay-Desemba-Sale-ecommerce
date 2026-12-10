@@ -1,0 +1,6 @@
+{
+  "name": "Salibay.com — Kenyan Local & Cross-Border Marketplace",
+  "description": "Shop global stores (US, UK, China, Dubai) and Salibay Local next-day delivery in Kenya with landed KES prices, M-Pesa payments, and GoShipping customs clearance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
